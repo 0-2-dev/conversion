@@ -2,7 +2,7 @@
 <html>
 
     <head>
-        <title>Unit Converter</title>
+        <title>Convert</title>
         <link rel="stylesheet" href="style.css">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,18 +13,45 @@
     <body>
 
     <div class = "result-bar">
-        <h1>Metric/Imperial Unit Conversion</h1>
-        <input id="unit-in">
-        <button id="convert-btn">Convert</button>
-    </div>
+        <h1 id="toggle">Metric to Imperial</h1>
 
-    <div class = "calc-bar" id="calc">
-<!-- Populated via script, example card: -->
-        <div class="conv-card">
-            <h2>Length (Meter/Feet)</h2>
-            <p>Placeholder | Placeholder</p>
+            <div class = "txt-boxes">
+                <div class="input-box">
+                    <input id="input-val"> 
+                    <span class="unit-tag" id="in-unit">m</span>
+                </div>
+                <div class="output-el">
+                    <span id="output-val"></span>
+                    <span class="unit-tag" id="out-unit">ft</span>
+                </div>
+            </div>
+
+            <div class = "txt-boxes">
+
+                <button id="convert-btn">Convert</button>
+                    <div class="settings">
+
+                        <label class = "radio-group">
+                            <input type="radio" name="unit" id="len" class="radio" checked> 
+                            <h3>Length</h3>
+                        </label>
+
+                        <label class = "radio-group">
+                            <input type="radio" name="unit" id="vol" class="radio"> 
+                            <h3>Volume</h3>
+                        </label>
+
+                        <label class = "radio-group">
+                            <input type="radio" name="unit" id="mas" class="radio"> 
+                            <h3>Mass</h3>
+                        </label>
+                        
+                    </div>
+            </div>
+    </div>
+    <div class="calc-bar" id="calc">
+
     </div>
     <script src="script.js"></script>
     </body>
-
 </html>
